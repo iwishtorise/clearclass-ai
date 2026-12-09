@@ -1,0 +1,17 @@
+{
+  "name": "clearclass-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ClearClass AI — assistência auditiva local (desktop + iOS)",
+  "workspaces": [
+    "apps/desktop"
+  ],
+  "scripts": {
+    "gen:policy": "node scripts/gen-policy.mjs",
+    "dev": "cd apps/desktop && bun run dev",
+    "build": "cd apps/desktop && bun run build",
+    "typecheck": "cd apps/desktop && bun run typecheck",
+    "asr": "bun engines/local-asr/bridge.ts",
+    "phone:check": "bun engines/local-asr/bench/phone-check.ts"
+  }
+}

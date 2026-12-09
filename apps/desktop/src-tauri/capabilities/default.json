@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Permissoes minimas: so a janela principal, sem plugins de rede.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

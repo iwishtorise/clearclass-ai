@@ -1,0 +1,20 @@
+{
+  "$comment": "Fonte única de verdade. Gerar codigo com: node scripts/gen-policy.mjs. Todos os valores sao politicos de seguranca (ver docs/privacy.md), nao sugestoes.",
+  "version": 1,
+  "volumeCeilingPercent": 40,
+  "defaultVolumePercent": 22,
+  "duckDepthPercent": 35,
+  "duckAttackMs": 150,
+  "duckReleaseMs": 350,
+  "fadeInMs": 1000,
+  "fadeOutMs": 900,
+  "silenceRampMs": 60,
+  "sessionReminderMinutes": 50,
+  "limiter": {
+    "thresholdDb": -10,
+    "kneeDb": 6,
+    "ratio": 12,
+    "attackMs": 3,
+    "releaseMs": 250
+  }
+}

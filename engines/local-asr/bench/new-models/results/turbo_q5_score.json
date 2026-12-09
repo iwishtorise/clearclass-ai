@@ -1,0 +1,40 @@
+{
+  "model": "models/whisper-pt-pt/ggml-large-v3-turbo-q5_0.bin",
+  "kind": "whisper.cpp",
+  "device": "Metal (Apple M1), 4 threads",
+  "dtype": "q5_0",
+  "text": "Bom dia! Hoje vamos estudar as bases de dados relacionais. A chave primária identifica cada registro de forma única. Na próxima aula vamos escrever consultas.",
+  "wer": 0.04,
+  "S": 1,
+  "D": 0,
+  "I": 0,
+  "errors": 1,
+  "ref_words": 25,
+  "ops": [
+    [
+      "S",
+      "registo",
+      "registro"
+    ]
+  ],
+  "keywords": {
+    "bases de dados relacionais": true,
+    "chave primaria": true,
+    "registo": false,
+    "de forma unica": true,
+    "escrever consultas": true
+  },
+  "repeated_4grams": [],
+  "timing": {
+    "load_s": 3.53,
+    "inference_median_s": null,
+    "rtf_median": null,
+    "audio_s": 15.42
+  },
+  "memory": null,
+  "backend": {
+    "device": "Metal (Apple M1), 4 threads",
+    "dtype_effective": null,
+    "mps_available": null
+  }
+}

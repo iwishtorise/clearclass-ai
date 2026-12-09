@@ -1,0 +1,7 @@
+file '<bench>//engines/local-asr/bench/clips/.turn-0.wav'
+file '<bench>//engines/local-asr/bench/clips/.pause.wav'
+file '<bench>//engines/local-asr/bench/clips/.turn-1.wav'
+file '<bench>//engines/local-asr/bench/clips/.pause.wav'
+file '<bench>//engines/local-asr/bench/clips/.turn-2.wav'
+file '<bench>//engines/local-asr/bench/clips/.pause.wav'
+file '<bench>//engines/local-asr/bench/clips/.turn-3.wav'

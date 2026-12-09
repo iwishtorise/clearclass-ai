@@ -1,0 +1,158 @@
+[
+  {
+    "id": "solo-30cm-limpo",
+    "pcm": "<bench>//engines/local-asr/bench/clips/solo-30cm-limpo.pcm",
+    "distanceM": 0.3,
+    "noiseSnrDb": null,
+    "noiseLevelDbfs": null,
+    "trueSnrDb": null,
+    "speechLevelDbfs": -19.6,
+    "sentences": [
+      "Hoje vamos estudar as bases de dados relacionais.",
+      "A chave primária identifica cada registo de forma única.",
+      "Na próxima aula escrevemos consultas com junções."
+    ],
+    "reference": "Hoje vamos estudar as bases de dados relacionais. A chave primária identifica cada registo de forma única. Na próxima aula escrevemos consultas com junções.",
+    "speakers": "multi",
+    "source": "sintese-pt-pt + distancia simulada"
+  },
+  {
+    "id": "solo-1m-limpo",
+    "pcm": "<bench>//engines/local-asr/bench/clips/solo-1m-limpo.pcm",
+    "distanceM": 1,
+    "noiseSnrDb": null,
+    "noiseLevelDbfs": null,
+    "trueSnrDb": null,
+    "speechLevelDbfs": -41.2,
+    "sentences": [
+      "Hoje vamos estudar as bases de dados relacionais.",
+      "A chave primária identifica cada registo de forma única.",
+      "Na próxima aula escrevemos consultas com junções."
+    ],
+    "reference": "Hoje vamos estudar as bases de dados relacionais. A chave primária identifica cada registo de forma única. Na próxima aula escrevemos consultas com junções.",
+    "speakers": "multi",
+    "source": "sintese-pt-pt + distancia simulada"
+  },
+  {
+    "id": "solo-2m-limpo",
+    "pcm": "<bench>//engines/local-asr/bench/clips/solo-2m-limpo.pcm",
+    "distanceM": 2,
+    "noiseSnrDb": null,
+    "noiseLevelDbfs": null,
+    "trueSnrDb": null,
+    "speechLevelDbfs": -44.9,
+    "sentences": [
+      "Hoje vamos estudar as bases de dados relacionais.",
+      "A chave primária identifica cada registo de forma única.",
+      "Na próxima aula escrevemos consultas com junções."
+    ],
+    "reference": "Hoje vamos estudar as bases de dados relacionais. A chave primária identifica cada registo de forma única. Na próxima aula escrevemos consultas com junções.",
+    "speakers": "multi",
+    "source": "sintese-pt-pt + distancia simulada"
+  },
+  {
+    "id": "solo-3m-limpo",
+    "pcm": "<bench>//engines/local-asr/bench/clips/solo-3m-limpo.pcm",
+    "distanceM": 3,
+    "noiseSnrDb": null,
+    "noiseLevelDbfs": null,
+    "trueSnrDb": null,
+    "speechLevelDbfs": -46.4,
+    "sentences": [
+      "Hoje vamos estudar as bases de dados relacionais.",
+      "A chave primária identifica cada registo de forma única.",
+      "Na próxima aula escrevemos consultas com junções."
+    ],
+    "reference": "Hoje vamos estudar as bases de dados relacionais. A chave primária identifica cada registo de forma única. Na próxima aula escrevemos consultas com junções.",
+    "speakers": "multi",
+    "source": "sintese-pt-pt + distancia simulada"
+  },
+  {
+    "id": "solo-1m-ruido-medio",
+    "pcm": "<bench>//engines/local-asr/bench/clips/solo-1m-ruido-medio.pcm",
+    "distanceM": 1,
+    "noiseSnrDb": 15,
+    "noiseLevelDbfs": -56.2,
+    "trueSnrDb": 15,
+    "speechLevelDbfs": -41.2,
+    "sentences": [
+      "Hoje vamos estudar as bases de dados relacionais.",
+      "A chave primária identifica cada registo de forma única.",
+      "Na próxima aula escrevemos consultas com junções."
+    ],
+    "reference": "Hoje vamos estudar as bases de dados relacionais. A chave primária identifica cada registo de forma única. Na próxima aula escrevemos consultas com junções.",
+    "speakers": "multi",
+    "source": "sintese-pt-pt + distancia simulada"
+  },
+  {
+    "id": "solo-1m-ruido-forte",
+    "pcm": "<bench>//engines/local-asr/bench/clips/solo-1m-ruido-forte.pcm",
+    "distanceM": 1,
+    "noiseSnrDb": 5,
+    "noiseLevelDbfs": -46.2,
+    "trueSnrDb": 5,
+    "speechLevelDbfs": -41.2,
+    "sentences": [
+      "Hoje vamos estudar as bases de dados relacionais.",
+      "A chave primária identifica cada registo de forma única.",
+      "Na próxima aula escrevemos consultas com junções."
+    ],
+    "reference": "Hoje vamos estudar as bases de dados relacionais. A chave primária identifica cada registo de forma única. Na próxima aula escrevemos consultas com junções.",
+    "speakers": "multi",
+    "source": "sintese-pt-pt + distancia simulada"
+  },
+  {
+    "id": "conversa-1m-limpo",
+    "pcm": "<bench>//engines/local-asr/bench/clips/conversa-1m-limpo.pcm",
+    "distanceM": 1,
+    "noiseSnrDb": null,
+    "noiseLevelDbfs": null,
+    "trueSnrDb": null,
+    "speechLevelDbfs": -41.8,
+    "sentences": [
+      "Podes explicar o que é uma chave estrangeira?",
+      "É uma coluna que aponta para a chave primária de outra tabela.",
+      "E o que acontece se apagarmos o registo original?",
+      "A base de dados pode recusar a operação, se a regra estiver definida."
+    ],
+    "reference": "Podes explicar o que é uma chave estrangeira? É uma coluna que aponta para a chave primária de outra tabela. E o que acontece se apagarmos o registo original? A base de dados pode recusar a operação, se a regra estiver definida.",
+    "speakers": "multi",
+    "source": "sintese-pt-pt + distancia simulada"
+  },
+  {
+    "id": "conversa-2m-limpo",
+    "pcm": "<bench>//engines/local-asr/bench/clips/conversa-2m-limpo.pcm",
+    "distanceM": 2,
+    "noiseSnrDb": null,
+    "noiseLevelDbfs": null,
+    "trueSnrDb": null,
+    "speechLevelDbfs": -45.1,
+    "sentences": [
+      "Podes explicar o que é uma chave estrangeira?",
+      "É uma coluna que aponta para a chave primária de outra tabela.",
+      "E o que acontece se apagarmos o registo original?",
+      "A base de dados pode recusar a operação, se a regra estiver definida."
+    ],
+    "reference": "Podes explicar o que é uma chave estrangeira? É uma coluna que aponta para a chave primária de outra tabela. E o que acontece se apagarmos o registo original? A base de dados pode recusar a operação, se a regra estiver definida.",
+    "speakers": "multi",
+    "source": "sintese-pt-pt + distancia simulada"
+  },
+  {
+    "id": "conversa-2m-ruido-medio",
+    "pcm": "<bench>//engines/local-asr/bench/clips/conversa-2m-ruido-medio.pcm",
+    "distanceM": 2,
+    "noiseSnrDb": 10,
+    "noiseLevelDbfs": -55.1,
+    "trueSnrDb": 10,
+    "speechLevelDbfs": -45.1,
+    "sentences": [
+      "Podes explicar o que é uma chave estrangeira?",
+      "É uma coluna que aponta para a chave primária de outra tabela.",
+      "E o que acontece se apagarmos o registo original?",
+      "A base de dados pode recusar a operação, se a regra estiver definida."
+    ],
+    "reference": "Podes explicar o que é uma chave estrangeira? É uma coluna que aponta para a chave primária de outra tabela. E o que acontece se apagarmos o registo original? A base de dados pode recusar a operação, se a regra estiver definida.",
+    "speakers": "multi",
+    "source": "sintese-pt-pt + distancia simulada"
+  }
+]

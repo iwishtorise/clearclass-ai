@@ -1,0 +1,17 @@
+{
+  "kind": "whisper.cpp",
+  "model": "models/whisper-pt-pt/ggml-large-v3-turbo-q5_0.bin",
+  "audio": "/tmp/clearclass-30cm.wav",
+  "audio_sha256": "9800ec76b39ae0af0bd83d4b87da1ce783279874e98f267c018626a26d5079c5",
+  "audio_s": 15.42,
+  "device": "Metal (Apple M1), 4 threads",
+  "dtype": "q5_0",
+  "backend": "ggml Metal + Accelerate BLAS",
+  "load_s": 3.53,
+  "inference_s": 31.35,
+  "total_process_s": 35.56,
+  "rtf": 2.033,
+  "text": "Bom dia! Hoje vamos estudar as bases de dados relacionais. A chave primária identifica cada registro de forma única. Na próxima aula vamos escrever consultas.",
+  "ok": true,
+  "notes": "whisper-cli, ficheiro completo, sem VAD, -l pt -t 4 -tpi 0 -ac 0; tempos de whisper_print_timings (total 34.88 s inclui load 3.53 s)."
+}

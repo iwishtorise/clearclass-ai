@@ -1,0 +1,22 @@
+# dependências
+node_modules/
+apps/desktop/dist/
+apps/ios/**/.build/
+apps/ios/**/*.xcodeproj/
+
+# Tauri
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+
+# modelos (pesos grandes — versionar só o README.md de cada pasta)
+models/*/**/*.bin
+models/*/**/*.gguf
+models/*/**/*.onnx
+models/*/**/*.mlmodelc
+!models/*/README.md
+
+# segredos e sistema
+.env
+.env.*
+.DS_Store
+*.log
