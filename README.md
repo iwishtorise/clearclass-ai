@@ -1,5 +1,8 @@
 # ClearClass AI
 
+
+> Estado: em desenvolvimento ativo (Fase 1). Repositório privado até à limpeza do histórico e auditoria final de segredos; depois será público como `clearclass-ai`.
+
 Assistência auditiva local para acompanhar aulas: mascaramento sonoro (branco/rosa/castanho/ambiente), reconhecimento de fala PT-PT e voz sintetizada, com **ducking** automático.
 
 Duas apps, um núcleo comum:
