@@ -1,6 +1,6 @@
 # ClearClass AI
 
-> Status: Active development (Phase 1). Private repository until history cleanup and a final secret audit are complete; then it will be published as `clearclass-ai`.
+> Status: Active development (Phase 1). Public repository — history cleaned and audited.
 
 Local hearing assistance for following classes: sound masking (white/pink/brown/ambient), PT-PT speech recognition and synthesized voice, with automatic **ducking**.
 
