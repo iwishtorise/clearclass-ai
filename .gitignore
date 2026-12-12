@@ -32,3 +32,5 @@ models/*/**/*.mlmodelc
 node_modules/
 *.tmp
 __pycache__/
+
+.build-local/
