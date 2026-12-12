@@ -1,56 +1,51 @@
 # ClearClass AI
 
+> Status: Active development (Phase 1). Private repository until history cleanup and a final secret audit are complete; then it will be published as `clearclass-ai`.
 
-> Estado: em desenvolvimento ativo (Fase 1). Repositório privado até à limpeza do histórico e auditoria final de segredos; depois será público como `clearclass-ai`.
+Local hearing assistance for following classes: sound masking (white/pink/brown/ambient), PT-PT speech recognition and synthesized voice, with automatic **ducking**.
 
-Assistência auditiva local para acompanhar aulas: mascaramento sonoro (branco/rosa/castanho/ambiente), reconhecimento de fala PT-PT e voz sintetizada, com **ducking** automático.
+Two apps, one shared core:
 
-Duas apps, um núcleo comum:
-
-| Alvo | Pasta | Estado |
+| Target | Folder | Status |
 |---|---|---|
-| macOS (Tauri 2 + React + Rust) | `apps/desktop` | Fase 1 — UI + motor de áudio no webview |
-| iOS (SwiftUI + AVFoundation) | `apps/ios` | Fase 1 + microfone Wi-Fi para o Mac |
+| macOS (Tauri 2 + React + Rust) | `apps/desktop` | Phase 1 — UI + audio engine in the webview |
+| iOS (SwiftUI + AVFoundation) | `apps/ios` | Phase 1 + Wi-Fi microphone for the Mac |
 
-## Fonte única de verdade
-- `shared/policy.json` — teto de volume, ducking, fades, limiter. Gera TS e Swift:
+## Single source of truth
+- `shared/policy.json` — volume ceiling, ducking, fades, limiter. Generates TS and Swift:
   ```bash
   node scripts/gen-policy.mjs
   ```
-- `shared/types/` — contratos TS; o equivalente Swift está em `apps/ios/ClearClassCore`.
-- `shared/protocols/` — WebSocket iPhone ↔ Mac (opt-in, rede local).
+- `shared/types/` — TS contracts; the Swift equivalent is in `apps/ios/ClearClassCore`.
+- `shared/protocols/` — WebSocket iPhone ↔ Mac (opt-in, local network).
 
-## Correr o desktop
+## Run the desktop app
 ```bash
 bun install
 bun run gen:policy
 bun run dev            # http://127.0.0.1:5273
-# app nativa (requer rustup + Xcode CLT):
+# native app (requires rustup + Xcode CLT):
 cd apps/desktop && bun run tauri dev
 ```
 
-## Correr o iOS
+## Run the iOS app
 ```bash
-cd apps/ios/ClearClassCore && swift build     # valida o núcleo em macOS
+cd apps/ios/ClearClassCore && swift build     # validates the core on macOS
 cd apps/ios && brew install xcodegen && xcodegen generate && open ClearClass.xcodeproj
 ```
 
-## iPhone como microfone Wi-Fi
-O iPhone capta com `AVAudioEngine` e envia PCM 16 bits mono (pacotes de 40 ms
-com sequência e timestamp) por WebSocket para o Mac, na rede local. O Mac
-entrega o áudio ao **mesmo** sidecar (DSP → Silero VAD → Whisper + Metal) e a
-interface permite alternar entre o microfone do Mac e o do iPhone.
+## iPhone as a Wi-Fi microphone
+The iPhone captures with `AVAudioEngine` and sends 16-bit mono PCM (40 ms packets with sequence and timestamp) over WebSocket to the Mac, on the local network. The Mac feeds the audio to the **same** sidecar (DSP → Silero VAD → Whisper + Metal), and the UI can switch between the Mac microphone and the iPhone.
 
 ```bash
-bun run asr            # servidor local: ponte ASR + servidor LAN do iPhone
-bun run dev            # escolher «iPhone 13 Pro (Wi-Fi)» e ligar o servidor
-bun run phone:check -- --clip solo-1m-limpo   # verificação ponta-a-ponta com áudio real
+bun run asr            # local server: ASR bridge + iPhone LAN server
+bun run dev            # select "iPhone 13 Pro (Wi-Fi)" and start the server
+bun run phone:check -- --clip solo-1m-limpo   # end-to-end check with real audio
 ```
-Token aleatório, servidor apenas no IPv4 privado, buffer de jitter limitado a
-240 ms. Detalhes, protocolo e limitações em [`docs/phone-link.md`](docs/phone-link.md).
+Random token, server on private IPv4 only, jitter buffer limited to 240 ms. Details, protocol and limitations in [`docs/phone-link.md`](docs/phone-link.md).
 
-## Base open source
-O Handy (`cjpais/Handy`, MIT) é referência para a pipeline de captura/VAD/ASR. Ver `THIRD-PARTY-NOTICES.md` e as obrigações de licença antes de copiar código.
+## Open-source foundation
+Handy (`cjpais/Handy`, MIT) is the reference for the capture/VAD/ASR pipeline. See `THIRD-PARTY-NOTICES.md` and the license obligations before copying code.
 
-## Segurança
-Volume limitado a 40 % com limiter obrigatório, sem amplificação automática, silêncio imediato, e nenhuma gravação de aulas em disco. Ver `docs/privacy.md`.
+## Safety
+Volume limited to 40% with a mandatory limiter, no automatic amplification, instant mute, and no recording of classes to disk. See `docs/privacy.md`.
